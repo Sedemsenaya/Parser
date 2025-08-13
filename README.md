@@ -1,4 +1,4 @@
-his assignment was locked Oct 15, 2023 at 11pm.
+This assignment was locked Oct 15, 2023 at 11pm.
 Overall Project Summary
 In this multi-phase project, you will write a C++ application that reads in the courses and prerequisite structure of an academic major and responds to a number of queries. For example:
 
